@@ -13,3 +13,7 @@
 предустановленные пакеты и предобученные веса, прямо предоставленные в задаче.
 Актуальные ограничения указаны в
 [техническом приложении](https://icaic-official.github.io/docs/technical-appendix.html).
+
+## Offline reading
+Download [the complete course as one HTML file](offline.html) and open it on a phone or tablet without internet. Code outputs and figures are embedded; running code still requires Python or Colab.
+
