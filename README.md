@@ -6,7 +6,7 @@
 
 Открывай `.ipynb` в папке [`notebooks`](notebooks) и выполняй ячейки сверху вниз.
 Выполненные ячейки и их вывод сохранены в файлах. Уроки доступны на
-[agzam.me/learn](https://agzam.me/learn/).
+[icaic.agzam.me/learn](https://icaic.agzam.me/learn/).
 
 Для Colab требуется интернет для установки библиотек и скачивания учебных
 датасетов или моделей. На самом соревновании ICAIC разрешены только
@@ -16,4 +16,5 @@
 
 ## Offline reading
 Download [the complete course as one HTML file](offline.html) and open it on a phone or tablet without internet. Code outputs and figures are embedded; running code still requires Python or Colab.
+
 
